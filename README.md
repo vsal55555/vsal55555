@@ -32,10 +32,13 @@ Here are some ideas to get you started:
 </a>
 <br />
 
-## I'm a iOS Developer!
+## I'm a Data professional!
 
-- 🔭 I’m currently working on Swift and Objective C projects
-- 📫 How to reach me: Email - vsal55555@gmail.com
+- 🔭    I’ve cross-functional experience spanning banking technology, data analytics, visualization, and digital problem-solving.
+  
+- 📊📈 SQL | Power BI | Data Modelling | ETL | Dashboard Development | Data Cleaning & Transformation | Banking IT Operations | Problem Solving | Python (Beginner) | Data Visualization |         Reporting Automation.
+  
+- 📫   How to reach me: Email - vsal55555@gmail.com
 
 ### Details:
 <details>
