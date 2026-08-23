@@ -36,7 +36,7 @@ Here are some ideas to get you started:
 
 - 🔭    I’ve cross-functional experience spanning banking technology, data analytics, visualization, and digital problem-solving.
   
-- 📊📈 SQL | Power BI | Data Modelling | ETL | Dashboard Development | Data Cleaning & Transformation | Banking IT Operations | Problem Solving | Python (Beginner) | Data Visualization |         Reporting Automation.
+- 📊📈 SQL | Power BI | Pandas | Data Modelling | ETL | Dashboard Development | Data Cleaning & Transformation | DBT | Problem Solving | Python (Beginner) | Data Visualization | Airflow | GCP | BigQuery |  Reporting Automation.
   
 - 📫   How to reach me: Email - vsal55555@gmail.com
 
